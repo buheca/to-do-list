@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Modern, şık ve animasyonlu bir To-Do List uygulaması.">
+    <title>Görev Yöneticisi | To-Do List</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Ionicons for icons -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+<body>
+    <div class="background-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+    </div>
+    
+    <main class="app-container">
+        <header class="app-header">
+            <h1>Görevlerim</h1>
+            <p class="date-display" id="dateDisplay">Bugün, 20 Şubat</p>
+        </header>
+        
+        <div class="task-input-container">
+            <input type="text" id="taskInput" placeholder="Yeni bir görev ekle..." autocomplete="off">
+            <button id="addTaskBtn" aria-label="Görev Ekle">
+                <ion-icon name="add-outline"></ion-icon>
+            </button>
+        </div>
+        
+        <div class="filters">
+            <button class="filter-btn active" data-filter="all">Tümü</button>
+            <button class="filter-btn" data-filter="active">Devam Eden</button>
+            <button class="filter-btn" data-filter="completed">Tamamlanan</button>
+        </div>
+        
+        <ul class="task-list" id="taskList">
+            <!-- Tasks will be injected here via JS -->
+        </ul>
+        
+        <div class="app-footer">
+            <span id="taskCount">0 görev kaldı</span>
+            <button id="clearCompletedBtn">Tamamlananları Temizle</button>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
